@@ -1,0 +1,100 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>State Map &middot; The Spiritual Foundations of the United States of America</title>
+<meta name="description" content="Interactive map of all 50 states: God in the state constitution preamble, the oath of office, and the year the state church ended.">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Libre+Caslon+Text:ital,wght@0,400;0,700;1,400&family=Inter:wght@400;500;600;700&display=swap" rel="stylesheet">
+<link rel="stylesheet" href="assets/style.css">
+<link rel="icon" href="assets/icon.svg" type="image/svg+xml">
+<link rel="icon" href="assets/favicon-32.png" sizes="32x32" type="image/png">
+<link rel="apple-touch-icon" href="assets/apple-touch-icon.png">
+<meta name="theme-color" content="#14213d">
+<meta property="og:type" content="website">
+<meta property="og:site_name" content="The Spiritual Foundations of the United States of America">
+<meta property="og:title" content="State Map · The Spiritual Foundations of the United States of America">
+<meta property="og:description" content="Interactive map of all 50 states: God in the state constitution preamble, the oath of office, and the year the state church ended.">
+<meta property="og:url" content="https://bumpnrun94.github.io/Spiritual-Foundations-of-America/states.html">
+<meta property="og:image" content="https://bumpnrun94.github.io/Spiritual-Foundations-of-America/assets/og.png">
+<meta property="og:image:type" content="image/png">
+<meta property="og:image:width" content="1200">
+<meta property="og:image:height" content="630">
+<meta property="og:image:alt" content="Navy card with the site title in cream type">
+<meta name="twitter:card" content="summary_large_image">
+<meta name="twitter:title" content="State Map · The Spiritual Foundations of the United States of America">
+<meta name="twitter:description" content="Interactive map of all 50 states: God in the state constitution preamble, the oath of office, and the year the state church ended.">
+<meta name="twitter:image" content="https://bumpnrun94.github.io/Spiritual-Foundations-of-America/assets/og.png">
+
+</head>
+<body>
+<a class="skip" href="#main">Skip to content</a>
+<header id="site-header"></header>
+<main id="main">
+
+  <section class="hero" style="padding:44px 0 34px">
+    <div class="wrap">
+      <p class="eyebrow">Fifty states and the District of Columbia</p>
+      <h1 style="font-size:clamp(1.8rem,3.6vw,2.6rem)">The state constitutions</h1>
+      <div class="hero-rule"></div>
+      <p class="lede">Click a state. Read the name it gives to God in its preamble, the oath its officers take, and the year its public church ended. The color shows the name for God.</p>
+    </div>
+  </section>
+
+  <section class="block">
+    <div class="wrap">
+      <div class="map-layout">
+        <div>
+          <div class="map-box">
+            <svg id="state-map" class="map-svg" viewBox="0 0 740 500" aria-label="Tile map of the 50 United States and the District of Columbia"></svg>
+            <div class="legend">
+              <span><i style="background:#14213d"></i>Almighty God</span>
+              <span><i style="background:#2d5a4a"></i>God</span>
+              <span><i style="background:#8a6a35"></i>Supreme Ruler, Supreme Being or Legislator</span>
+              <span><i style="background:#5b7aa0"></i>Divine guidance or goodness</span>
+              <span><i style="background:#9a9486"></i>No divine name in the preamble</span>
+            </div>
+          </div>
+          <div class="toolbar" style="margin-top:18px">
+            <label class="field grow">Find a state<input type="search" id="s-q" placeholder="Name or abbreviation"></label>
+            <label class="field">Show only<select id="s-filter">
+              <option value="">All entries</option>
+              <option value="god">Preamble names God</option>
+              <option value="oath">Oath says &ldquo;So help me God&rdquo;</option>
+              <option value="early">Church ended 1776&ndash;1798</option>
+              <option value="late">Church ended 1807&ndash;1833</option>
+              <option value="none">Never had a state church</option>
+            </select></label>
+          </div>
+          <div class="table-scroll">
+            <table class="state-table">
+              <thead><tr><th>State</th><th>Code</th><th>In force since</th><th>Name for God</th><th>Oath</th><th>Church ended</th></tr></thead>
+              <tbody id="state-rows"></tbody>
+            </table>
+          </div>
+        </div>
+        <aside class="detail" id="state-detail" aria-live="polite"></aside>
+      </div>
+
+      <div class="note" style="margin-top:26px">
+        <b>How to read this.</b> <b>In force since</b> gives the year the current constitution took effect. It is not the year of the preamble text: several preambles are older than the current text, and a few were carried forward word for word. The preamble clause is quoted from the text in force today. The oath column shows whether that constitution's oath ends &ldquo;So help me God.&rdquo; The last column shows the year the state stopped public support for one church. &ldquo;none&rdquo; means the state never had an established church. The sources are in the <a href="bibliography.html">bibliography</a>.
+      </div>
+    </div>
+  </section>
+
+</main>
+<footer id="site-footer"></footer>
+<script src="data/pillars.js"></script>
+<script src="data/quotes.js"></script>
+<script src="data/quote-links.js"></script>
+<script src="data/quotes-collection.js"></script>
+<script src="data/states.js"></script>
+<script src="data/charters.js"></script>
+<script src="data/proclamations.js"></script>
+<script src="data/modules.js"></script>
+<script src="data/bibliography.js"></script>
+<script src="assets/app.js"></script>
+</body>
+</html>
